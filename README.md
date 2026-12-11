@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://storegains.com" target="_blank">
-    <img src="./banner.jpg" alt="Abdul Rahman — Learn. Adapt. Build." width="100%" />
+    <img src="./banner.jpeg" alt="Abdul Rahman — Learn. Adapt. Build." width="100%" />
   </a>
 </p>
 
