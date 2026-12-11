@@ -4,7 +4,7 @@
   </a>
 </p>
 
-<h3 align="center">Founder @ Adeptible &nbsp;•&nbsp; Building Products & Businesses from Scratch</h3>
+<h3 align="center">Founder @Adeptible &nbsp;•&nbsp; Building Products & Businesses from Scratch</h3>
 
 <p align="center">
   <em>"Mastery isn’t a prerequisite to starting; it’s what happens when you adapt, learn in public, and build from Day 1."</em>
