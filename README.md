@@ -24,16 +24,13 @@
 
 Most people wait until they feel like an "expert" before they start building. I decided to do the opposite.
 
-I’m **Abdul Rahman**—documenting my unfiltered journey from learning software engineering to building **Adeptible**, an umbrella company designed to grow into a portfolio of independent internet businesses.
-
-* **Adept** — going deep, understanding a craft thoroughly, and executing with skill.
-* **-ible** — staying capable and adaptable, no matter how the market or challenge shifts.
+I’m **Abdul Rahman** documenting my unfiltered journey from learning software engineering to building **Adeptible**, an umbrella company designed to grow into a portfolio of independent internet businesses.
 
 ---
 
 ### Currently Building
 
-* **[StoreGains](https://storegains.com)** — Lightweight, native **Shopify Online Store 2.0 Liquid sections**, free copy-paste snippets, and merchant tools. Built to help Shopify brands replace bloated $15–$30/month apps with fast, standalone `.liquid` files they buy once and own forever.
+* **[StoreGains](https://storegains.com)** Lightweight, native **Shopify Online Store 2.0 Liquid sections**, free copy-paste snippets, and merchant tools. Built to help Shopify brands replace bloated $15–$30/month apps with fast, standalone `.liquid` files they buy once and own forever.
 
 ---
 
